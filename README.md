@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🌟 Eventia – On-Demand Home Cooked Food & Event Booking Platform
 
 🎯 Project Aim
@@ -110,3 +111,6 @@ Environment Management: dotenv
 ✅ License
 
 This project is licensed under the MIT License.
+=======
+# Eventia
+>>>>>>> 64cd8a22bc63da8547b56347e16d323d80851cb2
