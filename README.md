@@ -37,36 +37,20 @@ Admin panel for approvals.
 Role	Features
 Guest	Browse upcoming events, View event details
 User	Register/Login, Book/Cancel events, Add to favorites, View own bookings
-Organizer	Create/Update/Delete events, Manage bookings, View statistics
+Organizer	Create/Update/Delete events, Manage bookings
 Admin	Approve/Reject events, View all users, organizers, and events
 
 🚀 Getting Started
 1️⃣ Clone Repository
-git clone https://github.com/<your-username>/Eventia.git
+git clone https://github.com/VishalSingh085/Eventia.git
 cd Eventia
 
 2️⃣ Backend Setup
 cd server
 npm install
 
-
-Environment Variables (server/.env):
-
-PORT=3000
-MONGO_URI=<your-mongodb-uri>
-MONGO_URI_TEST=<your-mongodb-test-uri>
-JWT_SECRET=<your-jwt-secret>
-
-
 Run Backend in Development Mode:
-
 npm run dev
-
-
-Run Backend Tests:
-
-npm test
-
 
 Backend server runs on: http://localhost:3000
 
