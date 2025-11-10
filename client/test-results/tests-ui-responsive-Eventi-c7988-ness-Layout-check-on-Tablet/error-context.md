@@ -1,0 +1,57 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Eventia 🎭" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Eventia 🎭
+      - button [ref=e8]:
+        - img [ref=e9]
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - heading "Discover experiences. Book once. Remember forever." [level=1] [ref=e13]
+        - paragraph [ref=e14]: Eventia brings local events, food pop-ups and community festivals together — modern, safe, and delightful.
+        - generic [ref=e15]:
+          - link "Browse Events" [ref=e16] [cursor=pointer]:
+            - /url: /events
+          - link "Host an Event" [ref=e17] [cursor=pointer]:
+            - /url: /events/createEvent
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "Featured events" [level=2] [ref=e20]
+          - link "See all" [ref=e21] [cursor=pointer]:
+            - /url: /events
+        - generic [ref=e22]:
+          - article [ref=e23]:
+            - heading "Food Party 2025" [level=3] [ref=e24]
+            - paragraph [ref=e25]: 12/25/2025
+            - paragraph [ref=e26]: Indore
+            - generic [ref=e27]:
+              - link "View" [ref=e28] [cursor=pointer]:
+                - /url: /events/690b94a38e66f95dcf24e999
+              - generic [ref=e29]: "Seats: 88"
+          - article [ref=e30]:
+            - heading "Annual Tech Conference 2025" [level=3] [ref=e31]
+            - paragraph [ref=e32]: 11/23/2025
+            - paragraph [ref=e33]: Downtown Convention Center, 123 Tech Lane, San Francisco
+            - generic [ref=e34]:
+              - link "View" [ref=e35] [cursor=pointer]:
+                - /url: /events/690e411546728f51b086067f
+              - generic [ref=e36]: "Seats: 50"
+          - article [ref=e37]:
+            - heading "Quantum Computing Workshop" [level=3] [ref=e38]
+            - paragraph [ref=e39]: 11/29/2025
+            - paragraph [ref=e40]: 5-12-2025 10:30
+            - generic [ref=e41]:
+              - link "View" [ref=e42] [cursor=pointer]:
+                - /url: /events/6910ab6445de8dcd6e636708
+              - generic [ref=e43]: "Seats: 16"
+      - generic [ref=e45]:
+        - paragraph [ref=e47]: Discover and book amazing events near you — from concerts and food fests to workshops. Experience moments that matter.
+        - generic [ref=e48]:
+          - paragraph [ref=e49]: © 2025 Eventia
+          - paragraph [ref=e50]: Crafted with ❤️ by Vivekraj
+```
